@@ -449,6 +449,8 @@ section {
 }
 
 .copyright {
+  display: flex;
+  justify-content: space-around;
   text-align: center;
   border-top: 1px solid #383d48;
   padding: 18px 0;
