@@ -529,3 +529,11 @@ section {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Messages shown while cars are loading or when none are available */
+.car-message {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  text-align: center;
+  padding: 25px 10px;
+}
